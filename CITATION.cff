@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "KV transfer measurement: scripts, simulator and raw logs"
+type: software
+authors:
+  - family-names: Lee
+    given-names: Cheol
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0002-2523-6450"
+license: MIT
+repository-code: "https://github.com/freedomchurl/kv-transfer-measurement"
+version: "1.0.0"
+date-released: "2026-12-07"

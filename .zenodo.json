@@ -1,0 +1,23 @@
+{
+  "title": "KV transfer measurement: scripts, simulator and raw logs",
+  "upload_type": "software",
+  "description": "Companion artifact for the article \"When Does the KV Transfer Matter? A Measurement Study of Prefill-Decode Disaggregated LLM Serving\" (Cheol Lee, submitted to IEEE Access). It contains the scripts that ran on the GPU machines, the raw client and server logs of every measurement, the discrete-event simulator used in the routing study, and the analysis scripts that regenerate every table and figure. Code is MIT-licensed; data, logs, tables and figures under results/ are CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Lee, Cheol",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0002-2523-6450"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "disaggregated serving",
+    "key-value cache",
+    "LLM inference",
+    "vLLM",
+    "NIXL",
+    "performance measurement",
+    "time to first token"
+  ],
+  "access_right": "open"
+}
