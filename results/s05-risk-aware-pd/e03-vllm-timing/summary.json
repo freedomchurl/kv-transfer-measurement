@@ -1,0 +1,90 @@
+{
+ "purpose": "e03: which timing contract does vLLM P/D (NIXL + official toy proxy) follow?",
+ "pod": "RunPod 2x RTX 3090 community, $0.44/h total, ~1.2 h, ~USD 0.5; terminated",
+ "env": [
+  "proxy: vllm-src/tests/v1/kv_connector/nixl_integration/toy_proxy_server.py",
+  "vllm 0.34.0 torch 2.14.0+cu130",
+  "NVIDIA GeForce RTX 3090, 24576 MiB",
+  "NVIDIA GeForce RTX 3090, 24576 MiB"
+ ],
+ "scripts_commit": "see git log of experiments/e03-vllm-timing (run with commit ebd6494+fixes)",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "max_tokens": 32,
+ "reps": 12,
+ "prompts": "unique random word prompts (no prefix-cache hits); 'words' is not tokens",
+ "timing": [
+  {
+   "label": "colocated",
+   "words": 200,
+   "n": 12,
+   "ttft_med_ms": 33.3,
+   "ttft_p90_ms": 38.8,
+   "gap12_med_ms": 11.6,
+   "later_gap_med_ms": 11.3
+  },
+  {
+   "label": "colocated",
+   "words": 1500,
+   "n": 12,
+   "ttft_med_ms": 97.5,
+   "ttft_p90_ms": 103.0,
+   "gap12_med_ms": 11.1,
+   "later_gap_med_ms": 11.5
+  },
+  {
+   "label": "colocated",
+   "words": 6000,
+   "n": 12,
+   "ttft_med_ms": 411.0,
+   "ttft_p90_ms": 413.2,
+   "gap12_med_ms": 13.3,
+   "later_gap_med_ms": 11.8
+  },
+  {
+   "label": "pd_default",
+   "words": 200,
+   "n": 12,
+   "ttft_med_ms": 75.3,
+   "ttft_p90_ms": 76.0,
+   "gap12_med_ms": 12.0,
+   "later_gap_med_ms": 12.5
+  },
+  {
+   "label": "pd_default",
+   "words": 1500,
+   "n": 12,
+   "ttft_med_ms": 246.1,
+   "ttft_p90_ms": 256.2,
+   "gap12_med_ms": 11.5,
+   "later_gap_med_ms": 12.1
+  },
+  {
+   "label": "pd_default",
+   "words": 6000,
+   "n": 12,
+   "ttft_med_ms": 864.0,
+   "ttft_p90_ms": 904.0,
+   "gap12_med_ms": 10.0,
+   "later_gap_med_ms": 12.0
+  }
+ ],
+ "nixl_decode_log_windows": [
+  {
+   "n": 17,
+   "avg_xfer_ms": 36.289,
+   "p90_xfer_ms": 103.317,
+   "avg_mb": 16.471
+  },
+  {
+   "n": 12,
+   "avg_xfer_ms": 205.141,
+   "p90_xfer_ms": 421.834,
+   "avg_mb": 96.833
+  }
+ ],
+ "nixl_xfer_time_hist_note": "vllm:nixl_xfer_time_seconds: 37 transfers, sum 6.32 s (incl. warm-up)",
+ "failed": [
+  "UCX_TLS=tcp run: NIXL backend init error (NIXL_ERR_BACKEND); not measured",
+  "first attempt: FlashInfer sampler JIT failed (pod nvcc 12.4 vs torch cu130); fixed with VLLM_USE_FLASHINFER_SAMPLER=0"
+ ]
+}

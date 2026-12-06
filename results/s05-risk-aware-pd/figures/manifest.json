@@ -1,0 +1,18 @@
+{
+ "commit": "b797fa1e277473e4cfca7255c508145b4bd403a7",
+ "dirty": false,
+ "sources": [
+  "results/s05-risk-aware-pd/e02-des/links-v3.json",
+  "results/s05-risk-aware-pd/e04-transfer-share/raw/e04/timing.jsonl",
+  "results/s05-risk-aware-pd/e04-transfer-share/summary.json",
+  "results/s05-risk-aware-pd/e05-concurrency-fastpath/summary.json",
+  "results/s05-risk-aware-pd/e08-two-node-wan/raw/podA/e08/load.jsonl",
+  "results/s05-risk-aware-pd/e08-two-node-wan/raw/podB/e08/wan_xfer.jsonl",
+  "results/s05-risk-aware-pd/e08-two-node-wan/summary.json",
+  "results/s05-risk-aware-pd/e09-model-size/raw/e09/Qwen2.5-14B-Instruct_xfer.jsonl",
+  "results/s05-risk-aware-pd/e09-model-size/raw/e09/Qwen2.5-7B-Instruct_xfer.jsonl",
+  "results/s05-risk-aware-pd/e09-model-size/raw/e09/load.jsonl",
+  "results/s05-risk-aware-pd/e09-model-size/raw/e09/timing.jsonl",
+  "results/s05-risk-aware-pd/e09-model-size/summary.json"
+ ]
+}

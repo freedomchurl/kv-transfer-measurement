@@ -1,0 +1,23 @@
+{
+ "generated_by": "studies/s05-risk-aware-pd/analysis/make_tables.py",
+ "commit_at_generation": "160cb16470ccf9bd393434fdb1b10eac3d70071b",
+ "sources": [
+  "e02-des/baselines-v6.json",
+  "e02-des/colo-sensitivity-v1.json",
+  "e02-des/links-v3.json",
+  "e02-des/measured-v4.json",
+  "e04-transfer-share/raw/e04/timing.jsonl",
+  "e04-transfer-share/summary.json",
+  "e05-concurrency-fastpath/summary.json",
+  "e08-two-node-wan/summary.json",
+  "e09-model-size/overlap.json",
+  "e09-model-size/raw/e09/timing.jsonl",
+  "e09-model-size/summary.json",
+  "e10-larger-samples/raw/e10/load.jsonl",
+  "e10-larger-samples/raw/e10/timing.jsonl",
+  "e10-larger-samples/summary.json",
+  "e11-repeat-day/raw/e11/load.jsonl",
+  "e11-repeat-day/raw/e11/timing.jsonl",
+  "e11-repeat-day/summary_scripted.json"
+ ]
+}

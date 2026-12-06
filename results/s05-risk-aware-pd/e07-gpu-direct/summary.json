@@ -1,0 +1,170 @@
+{
+ "purpose": "e07 (machine M3): mean transfer time by configuration, size and clients, from raw/e07/load.jsonl",
+ "pod": "RunPod secure 2x A40, $1.18/h, terminated",
+ "env": "vllm 0.34.0 (raw/e07/env.txt)",
+ "data_path": "tcp/eth0 in both configurations (UCX protocol log)",
+ "script": "studies/s05-risk-aware-pd/analysis/e07_summary.py",
+ "commit": "e5119dda4518ec14e95c6fba4684a71d1caf72a9",
+ "rows": [
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 1,
+   "transfers": 24,
+   "kv_mb": 135.8,
+   "xfer_avg_ms": 285.9
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 2,
+   "transfers": 24,
+   "kv_mb": 135.5,
+   "xfer_avg_ms": 409.6
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 4,
+   "transfers": 24,
+   "kv_mb": 135.9,
+   "xfer_avg_ms": 555.4
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 8,
+   "transfers": 24,
+   "kv_mb": 135.6,
+   "xfer_avg_ms": 960.3
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 16,
+   "transfers": 24,
+   "kv_mb": 136.2,
+   "xfer_avg_ms": 582.1
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 1,
+   "transfers": 24,
+   "kv_mb": 402.9,
+   "xfer_avg_ms": 846.5
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 2,
+   "transfers": 24,
+   "kv_mb": 403.9,
+   "xfer_avg_ms": 987.7
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 4,
+   "transfers": 24,
+   "kv_mb": 403.1,
+   "xfer_avg_ms": 1234.1
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 8,
+   "transfers": 24,
+   "kv_mb": 402.5,
+   "xfer_avg_ms": 1258.2
+  },
+  {
+   "label": "bothvis",
+   "config": "both GPUs visible, GPU buffers, UCX defaults",
+   "k": 16,
+   "transfers": 24,
+   "kv_mb": 403.4,
+   "xfer_avg_ms": 1196.9
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 1,
+   "transfers": 24,
+   "kv_mb": 135.8,
+   "xfer_avg_ms": 278.0
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 2,
+   "transfers": 24,
+   "kv_mb": 135.5,
+   "xfer_avg_ms": 344.6
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 4,
+   "transfers": 24,
+   "kv_mb": 135.9,
+   "xfer_avg_ms": 561.5
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 8,
+   "transfers": 24,
+   "kv_mb": 135.6,
+   "xfer_avg_ms": 955.8
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 16,
+   "transfers": 24,
+   "kv_mb": 136.2,
+   "xfer_avg_ms": 892.9
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 1,
+   "transfers": 24,
+   "kv_mb": 402.9,
+   "xfer_avg_ms": 834.9
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 2,
+   "transfers": 24,
+   "kv_mb": 403.9,
+   "xfer_avg_ms": 941.5
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 4,
+   "transfers": 24,
+   "kv_mb": 403.1,
+   "xfer_avg_ms": 1624.3
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 8,
+   "transfers": 24,
+   "kv_mb": 402.5,
+   "xfer_avg_ms": 1232.2
+  },
+  {
+   "label": "bothvis_ipc",
+   "config": "both GPUs visible, GPU buffers, UCX_TLS=cuda_copy,cuda_ipc,sm,self,tcp",
+   "k": 16,
+   "transfers": 24,
+   "kv_mb": 403.4,
+   "xfer_avg_ms": 1349.2
+  }
+ ]
+}

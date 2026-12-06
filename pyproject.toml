@@ -1,0 +1,15 @@
+[project]
+name = "kv-transfer-measurement"
+version = "1.0.0"
+description = "Scripts, simulator and raw logs for 'When Does the KV Transfer Matter? A Measurement Study of Prefill-Decode Disaggregated LLM Serving'"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
