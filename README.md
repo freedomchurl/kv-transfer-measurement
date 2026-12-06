@@ -62,4 +62,15 @@ Exported from the author's private research repository at commit `a6c020abcef2c3
 Code: MIT (`LICENSE`). Data, logs, tables and figures under `results/`: CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
-To be added after publication. A Zenodo DOI will be attached to the release that matches the article.
+Release v1.0.0 (the version that matches the submitted article) is archived on Zenodo: https://doi.org/10.5281/zenodo.24906929 (concept DOI for all versions: https://doi.org/10.5281/zenodo.24906928).
+```
+@misc{kvartifact,
+  author       = {Lee, Cheol},
+  title        = {{KV} transfer measurement: scripts, simulator and raw logs},
+  howpublished = {Zenodo},
+  year         = {2026},
+  note         = {Version 1.0.0},
+  doi          = {10.5281/zenodo.24906929}
+}
+```
+The article citation will be added after publication.
